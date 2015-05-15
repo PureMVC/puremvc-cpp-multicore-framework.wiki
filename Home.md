@@ -7,7 +7,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 
 
 ## Status
-Production - [Version 1.0](https://github.com/PureMVC/puremvc-cpp-multicore-framework/blob/master/VERSION)
+Production - [Version 1.1.0](https://github.com/PureMVC/puremvc-cpp-multicore-framework/blob/master/VERSION)
 
 ## Platforms / Technologies
 * [C++](http://en.wikipedia.org/wiki/C%2B%2B)
